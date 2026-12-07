@@ -1,4 +1,4 @@
-# Simple React
+l# Simple React
 
 React landing page template designed by Cruip.
 
